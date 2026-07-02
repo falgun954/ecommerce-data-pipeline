@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data (generated at runtime — not source-controlled)
+data/raw/*
+data/processed/*
+data/staging/*
+data/modeled/*
+data/warehouse.db
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Airflow
+docker/logs/
+*.log

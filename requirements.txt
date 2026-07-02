@@ -1,0 +1,10 @@
+# Core pipeline dependencies (extract/transform/load + quality checks).
+# Note: Airflow is NOT listed here on purpose — it pulls in a heavy,
+# fragile dependency tree. The DAG in dags/ runs inside the Airflow
+# container defined in docker/docker-compose.yml, which installs Airflow
+# itself. Keeping it out of this file means `pip install -r requirements.txt`
+# stays fast and reliable for local development and CI.
+pandas>=2.1,<3.0
+sqlalchemy>=2.0,<3.0
+psycopg2-binary>=2.9,<3.0
+pyarrow>=15.0,<16.0
